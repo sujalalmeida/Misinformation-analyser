@@ -1,0 +1,33 @@
+# TruthLens - Misinformation Detection Agent
+# Core dependencies
+
+# LangGraph and LangChain
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-google-genai>=1.0.0
+langchain-core>=0.2.0
+
+# Web Framework
+streamlit>=1.32.0
+
+# NLP and Text Processing
+nltk>=3.8.1
+spacy>=3.7.0
+textblob>=0.18.0
+emoji>=2.10.0
+
+# Data Processing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# API and Environment
+google-generativeai>=0.4.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Utilities
+pydantic>=2.6.0
+python-dateutil>=2.8.2
+
+# Visualization (optional)
+plotly>=5.18.0

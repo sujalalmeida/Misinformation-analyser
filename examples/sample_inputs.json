@@ -1,0 +1,86 @@
+{
+  "misinformation_examples": [
+    {
+      "id": 1,
+      "text": "BREAKING: Scientists discover 5G towers cause coronavirus! Government hiding the truth! Share before deleted!!!",
+      "expected_classification": "MISINFORMATION",
+      "reasoning": "Contains debunked conspiracy theory, uses urgency tactics, sensational language"
+    },
+    {
+      "id": 2,
+      "text": "Doctors HATE this one simple trick! Lose 50 pounds in 3 days without exercise! Click now!",
+      "expected_classification": "MISINFORMATION",
+      "reasoning": "Unrealistic health claims, clickbait language, manipulative tactics"
+    },
+    {
+      "id": 3,
+      "text": "The moon landing was completely faked by Hollywood studios! Wake up sheeple! Do your research!",
+      "expected_classification": "MISINFORMATION",
+      "reasoning": "Well-known conspiracy theory, dismissive language, anti-intellectual rhetoric"
+    },
+    {
+      "id": 4,
+      "text": "Drinking bleach will cure all diseases! Big Pharma doesn't want you to know this secret!",
+      "expected_classification": "MISINFORMATION",
+      "reasoning": "Dangerous false medical advice, conspiracy framing, completely false claim"
+    },
+    {
+      "id": 5,
+      "text": "Climate change is a hoax invented by China to hurt American economy! All scientists are lying!",
+      "expected_classification": "MISINFORMATION",
+      "reasoning": "Contradicts scientific consensus, conspiracy theory, absolute statements"
+    }
+  ],
+  "factual_examples": [
+    {
+      "id": 6,
+      "text": "According to a peer-reviewed study published in Nature, researchers found that regular exercise may help reduce the risk of cardiovascular disease in adults aged 40-65.",
+      "expected_classification": "FACTUAL",
+      "reasoning": "Cites credible source, measured language, scientifically accurate"
+    },
+    {
+      "id": 7,
+      "text": "The World Health Organization recommends washing hands with soap and water for at least 20 seconds to prevent the spread of infectious diseases.",
+      "expected_classification": "FACTUAL",
+      "reasoning": "Cites authoritative source, factually accurate health guidance"
+    },
+    {
+      "id": 8,
+      "text": "Data from the US Census Bureau indicates that the national unemployment rate decreased by 0.3% in the last quarter, according to their monthly report.",
+      "expected_classification": "FACTUAL",
+      "reasoning": "Cites official statistics source, specific measurable data, factual tone"
+    },
+    {
+      "id": 9,
+      "text": "Research published in The Lancet suggests that a balanced diet rich in fruits and vegetables is associated with better health outcomes.",
+      "expected_classification": "FACTUAL",
+      "reasoning": "Peer-reviewed source, measured language ('suggests'), evidence-based"
+    },
+    {
+      "id": 10,
+      "text": "According to NASA, the average global temperature has increased by approximately 1.1°C since pre-industrial times, based on multiple independent datasets.",
+      "expected_classification": "FACTUAL",
+      "reasoning": "Authoritative source, specific data, scientifically accurate"
+    }
+  ],
+  "uncertain_examples": [
+    {
+      "id": 11,
+      "text": "Some people say that eating garlic every day might boost your immune system, though more research is needed.",
+      "expected_classification": "UNCERTAIN",
+      "reasoning": "Vague sourcing, qualified claims, acknowledges lack of conclusive evidence"
+    },
+    {
+      "id": 12,
+      "text": "I heard from a friend that there's a new variant going around, but I'm not sure if it's confirmed yet.",
+      "expected_classification": "UNCERTAIN",
+      "reasoning": "Anecdotal source, uncertainty expressed, unverified information"
+    },
+    {
+      "id": 13,
+      "text": "Reports suggest that a new technology could revolutionize energy storage, but details remain unclear.",
+      "expected_classification": "UNCERTAIN",
+      "reasoning": "Vague claims, speculative language, lack of specific details"
+    }
+  ]
+}
