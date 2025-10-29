@@ -98,7 +98,7 @@ NLPISE/
     └── sample_inputs.json     # Example texts to test
 ```
 
-## 🎯 Usage Examples
+##  Usage Examples
 
 ### Via UI
 1. Launch the Streamlit app
@@ -124,7 +124,7 @@ print(f"Confidence: {result['confidence_score']}%")
 print(f"Reasoning: {result['explanation']}")
 ```
 
-## 🧠 How It Works
+##  How It Works
 
 ### 1. Text Preprocessing
 - Cleans and normalizes input text
@@ -147,15 +147,6 @@ print(f"Reasoning: {result['explanation']}")
 - Provides structured JSON output
 - Generates human-readable explanations
 
-## 🔧 Configuration
-
-Edit `config.py` to customize:
-- API settings
-- Confidence thresholds
-- Pattern detection rules
-- UI customization
-
-## 🧪 Testing
 
 ```bash
 # Run unit tests
@@ -174,29 +165,4 @@ python -c "from tests.test_workflow import test_sample_inputs; test_sample_input
 - Confidence: **89%**
 - Reasoning: "This text contains a debunked conspiracy theory. The claim contradicts extensive scientific evidence, photographic documentation, and testimonies from multiple independent sources. Language patterns show sensationalism ('Breaking news') typical of misinformation."
 
-## 🤝 Contributing
 
-Feel free to enhance TruthLens with:
-- Additional fact-checking data sources
-- More sophisticated NLP models
-- Multi-language support
-- Advanced pattern detection
-
-## 📝 License
-
-MIT License - Feel free to use for educational purposes
-
-## ⚠️ Disclaimer
-
-TruthLens is an educational project demonstrating NLP and AI agent techniques. It should not be the sole source for determining misinformation in real-world scenarios. Always verify critical information through multiple reliable sources.
-
-## 🙏 Acknowledgments
-
-- Built with LangGraph and LangChain
-- Powered by Google Gemini API
-- UI with Streamlit
-- NLP processing with spaCy and NLTK
-
----
-
-**Made with ❤️ for NLP/ISE Course**
